@@ -1,374 +1,507 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>
-        Kritika Modi
-    </title>
+    <title>Kritika Modi | Backend Developer</title>
+    <meta name="description"
+        content="Backend Software Developer with production experience in Java, Spring Boot, RESTful APIs, MySQL, Redis, and Kafka. Experience at Ola Electric.">
+    <meta name="author" content="Kritika Modi">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kritika Modi | Backend Developer">
+    <meta property="og:description"
+        content="Backend Software Developer building scalable, event-driven systems with Java, Spring Boot, Kafka, Redis, and MySQL.">
+    <meta property="og:image" content="images/profile.jpg">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kritika Modi | Backend Developer">
+    <meta name="twitter:description"
+        content="Backend Software Developer — Java, Spring Boot, Kafka, Redis, MySQL. Experience at Ola Electric.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="style.css">
     <script src="https://kit.fontawesome.com/d6dff3f8be.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
 
-
     <header id="body-header">
-        <nav id="navigation">
-            <div class="dropdown-menu text-right">
-                <div class="bars">
-                    <i class="fas fa-bars"></i>
-                </div>
-                <div class="dropdown-list nav-menu">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <nav id="navigation" aria-label="Primary">
+            <a class="nav-brand" href="#body-header">KM</a>
+            <button type="button" class="bars" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+            <div class="dropdown-menu">
+                <div class="dropdown-list nav-menu" id="mobile-menu">
                     <ul class="no-list-style">
-
-                        <li>
-                            <a href="#"> Home </a>
-                        </li>
-                        <li>
-                            <a href="#about"> About </a>
-                        </li>
-                        <li>
-                            <a href="#education">Education</a>
-                        </li>
-                        <li>
-                            <a href="#skills"> Skills </a>
-                        </li>
-                        <li>
-                            <a href="#achievement">Achievement</a>
-                        </li>
-
-                        <li>
-                            <a href="#contact">Contact</a>
-                        </li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#focus">Focus</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#leadership">Leadership</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#achievement">Wins</a></li>
+                        <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
-
             </div>
-
-            <ul class="horizontal-list text-center nav-menu">
-
-                <li><a href="#">Home</a></li>
-                <li><a href="#education">Education</a> </li>
-                <li><a href="#skills">Skills</a> </li>
-                <li><a href="#achievement">Achievement</a> </li>
-                <li><a href="#contact">Contact</a> </li>
-
-
-
+            <ul class="horizontal-list text-center nav-menu desktop-nav">
+                <li><a href="#about">About</a></li>
+                <li><a href="#focus">Focus</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
 
-
-        <div class="text-center">
-            <div id="user">
-                KRITIKA MODI
+        <div class="text-center hero-content reveal-hero">
+            <p class="hero-kicker">Backend systems · Event pipelines · Real-time APIs</p>
+            <div id="user">KRITIKA MODI</div>
+            <p class="hero-role">Backend Developer</p>
+            <p class="hero-tagline">I turn messy operational workflows into reliable, event-driven backend systems.</p>
+            <div class="hero-cta">
+                <a class="cta-button" href="KritikaModi_CV.docx" download>Download Resume</a>
+                <a class="cta-button cta-button-secondary" href="#experience">See experience</a>
             </div>
-            <div>
-                <ul class="horizontal-list text-center social-icons"  >
-
-                    <li><a href="https://www.linkedin.com/in/kritika-modi-897b36197/" target="_blank"><i
-                                class="fa-brands fa-linkedin-in"></i></a></li>
-
-                    <li><a href="https://github.com/kritikamodi-17" target="_blank"><i
-                                class="fa-brands fa-github"></i></a></li>
-
-                    <li><a href="https://twitter.com/KritikaModi08" target="_blank"><i class="fa-brands fa-twitter"></i></a>
-                    </li>
-
-                    <li><a href="mailto:kritikamodi766@gmail.com" target="_blank"><i class="fa-solid fa-reply"></i></a></li>
-                </ul>
-
-            </div>
+            <ul class="horizontal-list text-center social-icons">
+                <li>
+                    <a href="https://www.linkedin.com/in/kritika-modi-897b36197/" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                </li>
+                <li>
+                    <a href="https://github.com/kritikamodi-17" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                </li>
+                <li>
+                    <a href="https://twitter.com/KritikaModi08" target="_blank" rel="noopener noreferrer"
+                        aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+                </li>
+                <li>
+                    <a href="mailto:kritikamodi766@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"
+                            aria-hidden="true"></i></a>
+                </li>
+            </ul>
         </div>
+        <a class="scroll-hint" href="#about" aria-label="Scroll to about">
+            <span class="scroll-cursor" aria-hidden="true">&gt;_</span>
+        </a>
     </header>
-
-
 
     <main>
 
-        <section id="about">
+        <section id="about" class="reveal">
             <div id="my-image" class="text-center">
-                <img src="images/0.jpg" alt="my image">
-
+                <img src="images/profile.jpg" alt="Portrait of Kritika Modi" width="288" height="288" loading="eager">
             </div>
-            <p id="introduction">
-                <b> Kritika Modi </b> "Enthusiastic Software Engineer with a strong passion for software development
-                and a deep appreciation for design thinking principles. Proficient in HTML5, CSS3, JavaScript, and Java,
-                with hands-on experience in Data Structures and Algorithms and MySQL. Committed to crafting innovative
-                solutions by
-                combining technical expertise with creative problem-solving. Eager to contribute to meaningful projects
-                and collaborate within a dynamic team to drive impactful results."
-                My approach to challenges reflects a dynamic thinking ability that merges analytical rigour with
-                creative exploration. I thrive on breaking down complex problems into manageable components and
-                developing comprehensive solutions. This structured yet innovative mindset allows me to navigate diverse
-                scenarios with an open mind, fostering both adaptability and insightful decision-making.
-            </p>
+            <div class="about-copy">
+                <h1 class="section-heading about-heading">
+                    <span>ABOUT</span>
+                </h1>
+                <p id="introduction">
+                    <b>Kritika Modi</b> is a Backend Software Developer with hands-on production experience building
+                    scalable, event-driven backend systems using Java, Spring Boot, RESTful APIs, MySQL, Redis, and Kafka.
+                    Proven track record of automating manual operational workflows, integrating async event pipelines for
+                    high-volume order processing, and shipping real-time APIs that directly support business teams. Strong
+                    foundation in DSA, OOP, and backend system design.
+                </p>
+            </div>
         </section>
 
-        <section id="education">
+        <section id="focus" class="focus-section reveal">
+            <div class="section-intro">
+                <h1 class="section-heading">
+                    <span><i class="fa-solid fa-bolt" aria-hidden="true"></i></span>
+                    <span>IN PRODUCTION</span>
+                </h1>
+                <p class="section-lead">Problems I tackled at Ola Electric — each one led with the bottleneck, not a feature list.</p>
+            </div>
+            <div class="focus-grid">
+                <article class="focus-block">
+                    <span class="focus-index">01</span>
+                    <h2>Offline refunds were stuck in manual ops</h2>
+                    <p>Cheque collection, bank-detail entry, and UTR tracking lived outside the system. Built an
+                        AI-integrated OCR pipeline with document-specific prompt engineering, Vault storage, UTR
+                        validation, and fulfilment-action workflows so finance/ops can complete refunds end-to-end inside OMS.</p>
+                </article>
+                <article class="focus-block">
+                    <span class="focus-index">02</span>
+                    <h2>Order state changes needed async reliability</h2>
+                    <p>Integrated Kafka event pipelines in OMS for ownership transfer and order lifecycle events —
+                        async, decoupled updates with retry handling and idempotent processing for high-volume order
+                        state changes.</p>
+                </article>
+                <article class="focus-block">
+                    <span class="focus-index">03</span>
+                    <h2>Sales teams needed live quotes on the floor</h2>
+                    <p>Built real-time pricing and delivery-estimate APIs for experience center sales teams so agents
+                        can quote customers instantly during in-store interactions.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="experience" class="reveal">
             <h1 class="section-heading mb75px">
-                <span>
-                    <i class="fa-solid fa-user-graduate"></i>
-                </span>
-                <span>
-                    EDUCATION
-                </span>
+                <span><i class="fa-solid fa-briefcase" aria-hidden="true"></i></span>
+                <span>EXPERIENCE</span>
             </h1>
             <div class="timeline">
-                <div class="timeline-box">
+                <div class="timeline-box experience-panel">
+                    <div class="exp-badge">Jun 2025 – May 2026</div>
                     <div class="timeline-heading">
-                        <h1>
-                            CV RAMAN Global University, Bhubaneswar
-                        </h1>
-                        <h5>
-                            (2022-2026)
-                        </h5>
-
+                        <h2>Ola Electric</h2>
+                        <h3 class="role-title">Backend Developer Intern</h3>
+                        <h5>Bengaluru, India</h5>
                     </div>
                     <div class="timeline-work">
-                        CGPA: 8.76 <br>
-                        <br>
-                        <b>Coordinator, Anubhuti Dramatics Club :</b>
-
-                        I have honed my ability to speak boldly in public settings.
-                        Through various experiences and opportunities, I've learned invaluable skills 
-                        that have empowered me to confidently address audiences. 
-                        One significant achievement was winning the second prize in the Nukkad competition at IIT Kharagpur.
-                        It's a testament to our dedication and passion for the art of drama and storytelling.
-                        <br>
-                        <b>Coordinator, NSS(National Servive Scheme) Club :</b>
-
-                        I hold a pivotal role in organizing and leading impactful community service initiatives. 
-                        Through our collective efforts, we aim to make a meaningful difference in the lives of those in need.
-                        Whether it's organizing blood donation drives, conducting cleanliness campaigns, 
-                        or volunteering at local schools and orphanages, our club strives to instill a sense of social 
-                        responsibility among students.
+                        <ul class="entry-list">
+                            <li>Automated offline refund operations that were previously manual (cheque collection, bank
+                                detail entry, UTR tracking) by building an AI-integrated OCR pipeline — with
+                                document-specific prompt engineering for accurate field extraction — along with Vault
+                                storage, UTR validation, and fulfilment-action workflows, enabling finance/ops to
+                                complete refunds end-to-end inside OMS.</li>
+                            <li>Integrated Kafka event pipelines in OMS for ownership transfer and order lifecycle
+                                events, enabling async, decoupled updates across systems with retry handling and
+                                idempotent processing — improving reliability of high-volume order state changes.</li>
+                            <li>Built real-time pricing and delivery-estimate APIs for experience center sales teams,
+                                helping agents quote customers instantly during in-store interactions and improve deal
+                                closure rates.</li>
+                        </ul>
+                        <div class="tech-chips">
+                            <span>Java</span><span>Spring Boot</span><span>Kafka</span><span>OCR</span>
+                            <span>Prompt Engineering</span><span>RESTful APIs</span>
+                        </div>
                     </div>
                 </div>
-                <div class="timeline-box">
-                    <div class="timeline-heading">
-                        <h1 class="college">
-                            DAV Public School
-                        </h1>
-                        <h5>
-                            (2020-2022)
-                        </h5>
-
-                    </div>
-                    <div class="timeline-work">
-                        Percentage : 85% <br>
-                        <br>
-                        <b>Debate Club :</b>
-                        As an active member of the Debate Club, I participated in weekly discussions and formal debates
-                        on a wide range of topics. This experience honed my public speaking and critical thinking
-                        skills.hrough participating in inter-school debate competitions, I developed the ability to
-                        think on my feet and respond eloquently to counterarguments.
-                        <br>
-                        <b>Head Girl :</b>
-
-                        As the head girl of my school, I cultivated advanced leadership qualities
-                        and a profound sense of responsibility. This role instilled in me the ability to
-                        effectively manage diverse tasks, inspire others, and navigate complex situations 
-                        with poise and determination.
-                    </div>
-                </div>
-                <div class="timeline-box">
-                    <div class="timeline-heading">
-                        <h1>
-                            DAV Public School
-                        </h1>
-                        <h5>
-                            ( -2020)
-                        </h5>
-
-                    </div>
-                    <div class="timeline-work">
-                        Percentage : 90.86% <br><br>
-                        <b>Rotary club International :</b> winner of painting competition held among all the schools of
-                        state.
-                        <br>
-                        
-                    </div>
-                </div>
-
                 <div class="timeline-divider">
                     <div class="timeline-traveller">
-                        <i class="fa-solid fa-plane"></i>
+                        <i class="fa-solid fa-plane" aria-hidden="true"></i>
                     </div>
                 </div>
-
             </div>
-
         </section>
 
+        <section id="projects" class="projects-section reveal">
+            <div class="section-intro">
+                <h1 class="section-heading">
+                    <span><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+                    <span>PROJECTS</span>
+                </h1>
+                <p class="section-lead">Built end-to-end systems where the technical problem — not the UI chrome — came first.</p>
+            </div>
 
+            <article class="project-panel">
+                <div class="project-meta">
+                    <span class="project-num">01</span>
+                    <h2>Quiz Management System</h2>
+                    <p class="project-stack">Java · Spring Boot · MySQL · RESTful APIs</p>
+                </div>
+                <div class="project-body">
+                    <p class="project-hook">Solved the manual-grading bottleneck for institutions by automating real-time
+                        evaluation and score tracking across 1,000+ quiz attempts — cutting assessment turnaround from
+                        days to seconds.</p>
+                    <ul class="entry-list">
+                        <li>Handles 1,000+ quiz records with secure user authentication.</li>
+                        <li>RESTful APIs for creating quizzes, fetching questions, submitting answers, and tracking
+                            performance.</li>
+                        <li>Designed to support new categories, difficulty levels, and gamification features.</li>
+                    </ul>
+                </div>
+            </article>
 
-        <section id="skills">
+            <article class="project-panel project-panel-alt project-panel-rideshare">
+                <div class="project-meta">
+                    <span class="project-num">02</span>
+                    <h2>Ride-Sharing Application</h2>
+                    <p class="project-stack">Java · Spring Boot · React · TypeScript · MySQL · RESTful APIs · JWT · Redis</p>
+                </div>
+                <div class="project-body">
+                    <p class="project-hook">Solved reliable ride-matching and status coordination between riders and
+                        drivers with a state-driven workflow engine (requested → accepted → in-progress → completed),
+                        reducing miscommunication and failed trips.</p>
+                    <ul class="entry-list">
+                        <li>Full-stack Rider and Driver workflows with 5+ real-time ride states.</li>
+                        <li>JWT authentication and Redis caching for security and session performance.</li>
+                        <li>Profile management with avatar upload across 24 files and 2,500+ lines of production-ready
+                            code.</li>
+                    </ul>
+                </div>
+                <div class="project-gallery" aria-label="RideShare app screenshots">
+                    <div class="gallery-track">
+                        <div class="gallery-slide">
+                            <figure class="gallery-item">
+                                <img src="images/projects/rideshare-landing.jpg" alt="RideShare landing page with Move smarter call to action" loading="lazy" width="1024" height="479">
+                                <figcaption>Landing</figcaption>
+                            </figure>
+                            <figure class="gallery-item">
+                                <img src="images/projects/rideshare-dashboard.jpg" alt="RideShare home dashboard with pickup drop search and ride options" loading="lazy" width="1024" height="498">
+                                <figcaption>Home dashboard</figcaption>
+                            </figure>
+                            <figure class="gallery-item">
+                                <img src="images/projects/rideshare-book-map.jpg" alt="RideShare book a ride form with Leaflet map of Mumbai" loading="lazy" width="1024" height="583">
+                                <figcaption>Book + map</figcaption>
+                            </figure>
+                            <figure class="gallery-item">
+                                <img src="images/projects/rideshare-options.jpg" alt="RideShare ride options Mini Prime Bike Auto with Book Ride confirm" loading="lazy" width="1024" height="498">
+                                <figcaption>Ride options</figcaption>
+                            </figure>
+                        </div>
+                        <div class="gallery-slide" aria-hidden="true">
+                            <figure class="gallery-item">
+                                <img src="images/projects/rideshare-landing.jpg" alt="" loading="lazy" width="1024" height="479">
+                                <figcaption>Landing</figcaption>
+                            </figure>
+                            <figure class="gallery-item">
+                                <img src="images/projects/rideshare-dashboard.jpg" alt="" loading="lazy" width="1024" height="498">
+                                <figcaption>Home dashboard</figcaption>
+                            </figure>
+                            <figure class="gallery-item">
+                                <img src="images/projects/rideshare-book-map.jpg" alt="" loading="lazy" width="1024" height="583">
+                                <figcaption>Book + map</figcaption>
+                            </figure>
+                            <figure class="gallery-item">
+                                <img src="images/projects/rideshare-options.jpg" alt="" loading="lazy" width="1024" height="498">
+                                <figcaption>Ride options</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="education" class="reveal">
             <h1 class="section-heading mb75px">
-                <span>
-                    <i class="fa-solid fa-laptop-code"></i>
-                </span>
-                <span>
-                    SKILLS
-                </span>
+                <span><i class="fa-solid fa-user-graduate" aria-hidden="true"></i></span>
+                <span>EDUCATION</span>
+            </h1>
+            <div class="edu-row">
+                <div class="edu-block">
+                    <h2>C.V. Raman Global University</h2>
+                    <p class="edu-degree">B.Tech in Computer Science and Engineering</p>
+                    <p class="edu-meta">2022 – 2026 · Bhubaneswar, Odisha</p>
+                    <p class="edu-stat">CGPA <strong>9.31 / 10.0</strong></p>
+                </div>
+                <div class="edu-block">
+                    <h2>DAV Public School</h2>
+                    <p class="edu-degree">CBSE (Class XII)</p>
+                    <p class="edu-meta">2020 – 2022 · Ramgarh, Jharkhand</p>
+                    <p class="edu-stat">Percentage <strong>85.2%</strong></p>
+                </div>
+                <div class="edu-block">
+                    <h2>DAV Public School</h2>
+                    <p class="edu-degree">Class X</p>
+                    <p class="edu-meta">Ramgarh, Jharkhand</p>
+                    <p class="edu-stat">Percentage <strong>90.2%</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="leadership" class="reveal">
+            <h1 class="section-heading mb75px">
+                <span><i class="fa-solid fa-users" aria-hidden="true"></i></span>
+                <span>LEADERSHIP</span>
+            </h1>
+            <div class="lead-row">
+                <article class="lead-block">
+                    <h2>Head Girl</h2>
+                    <p class="lead-org">DAV Public School</p>
+                    <p class="lead-desc">Represented the student body and led school-wide initiatives, coordinating between students and administration.</p>
+                </article>
+                <article class="lead-block">
+                    <h2>Dance Club Head</h2>
+                    <p class="lead-org">DAV Public School</p>
+                    <p class="lead-desc">Led the school's dance club — team coordination, choreography, and representing the school at inter-school cultural events.</p>
+                </article>
+                <article class="lead-block">
+                    <h2>President, NSS Club</h2>
+                    <p class="lead-org">C.V. Raman Global University</p>
+                    <p class="lead-desc">Led the National Service Scheme chapter at CGU, organizing community service drives and volunteer coordination across the university.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="reveal">
+            <h1 class="section-heading mb75px">
+                <span><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+                <span>SKILLS</span>
             </h1>
 
-            <div class="logos">
-                <div class="logos-slide">
-
-                    <img width="180" height="180" src="https://img.icons8.com/color/240/html-5--v1.png"
-                        alt="html-5--v1" />
-
-                    <img width="180" height="180" src="https://img.icons8.com/color/240/css3.png" alt="css3" />
-
-
-                    <img width="180" height="180" src="https://img.icons8.com/color/240/javascript--v1.png"
-                        alt="javascript--v1" />
-
-
-                    <img width="180" height="180" src="https://img.icons8.com/color/240/java-coffee-cup-logo--v1.png"
-                        alt="java-coffee-cup-logo--v1" />
-
-                    <img width="180" height="180" src="https://img.icons8.com/color/240/mysql-logo.png"
-                        alt="mysql-logo" />
-                    <img width="180" height="180" src="https://img.icons8.com/color/180/git.png" alt="git" />
-                    
-
-
+            <div class="skills-groups">
+                <div class="skill-group">
+                    <h3>Languages &amp; Backend</h3>
+                    <div class="tech-chips">
+                        <span>Java</span><span>Python</span><span>SQL</span><span>Spring Boot</span>
+                        <span>RESTful APIs</span><span>JWT</span>
+                    </div>
                 </div>
-                <div class="logos-slide">
-
-                    <img width="180" height="180" src="https://img.icons8.com/color/240/html-5--v1.png"
-                        alt="html-5--v1" />
-
-                    <img width="180" height="180" src="https://img.icons8.com/color/240/css3.png" alt="css3" />
-
-
-                    <img width="180" height="180" src="https://img.icons8.com/color/240/javascript--v1.png"
-                        alt="javascript--v1" />
-
-
-                    <img width="180" height="180" src="https://img.icons8.com/color/240/java-coffee-cup-logo--v1.png"
-                        alt="java-coffee-cup-logo--v1" />
-
-                    <img width="180" height="180" src="https://img.icons8.com/color/240/mysql-logo.png"
-                        alt="mysql-logo" />
-                    <img width="180" height="180" src="https://img.icons8.com/color/180/git.png" alt="git" />
-
-
+                <div class="skill-group">
+                    <h3>Data &amp; Messaging</h3>
+                    <div class="tech-chips">
+                        <span>MySQL</span><span>Redis</span><span>Apache Kafka</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Tools &amp; Concepts</h3>
+                    <div class="tech-chips">
+                        <span>Git</span><span>GitHub</span><span>Jenkins</span><span>DSA</span>
+                        <span>OOPs</span><span>DBMS</span><span>OS</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>AI/ML</h3>
+                    <div class="tech-chips">
+                        <span>OCR Integration</span><span>Prompt Engineering</span>
+                    </div>
                 </div>
             </div>
 
-
+            <div class="logos" aria-hidden="true">
+                <div class="logos-slide">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/java-coffee-cup-logo--v1.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/spring-logo.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/python--v1.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/mysql-logo.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/redis.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/git.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/jenkins.png" alt="" loading="lazy">
+                </div>
+                <div class="logos-slide">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/java-coffee-cup-logo--v1.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/spring-logo.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/python--v1.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/mysql-logo.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/redis.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/git.png" alt="" loading="lazy">
+                    <img width="100" height="100" src="https://img.icons8.com/color/240/jenkins.png" alt="" loading="lazy">
+                </div>
+            </div>
         </section>
 
-
-        <section id="achievement">
-            <h1 class="section-heading mb75px">
-                <span>
-                    <i class="fa-solid fa-user"></i>
-                </span>
-                <span>
-                   ACHIEVEMENT
-                </span>
+        <section id="certs" class="certs-section reveal">
+            <h1 class="section-heading">
+                <span><i class="fa-solid fa-certificate" aria-hidden="true"></i></span>
+                <span>CERTIFICATIONS</span>
             </h1>
+            <div class="certs-track" aria-label="Certification list">
+                <div class="certs-slide">
+                    <span>Java DSA — Coding Ninjas</span>
+                    <span>SQL Advanced — HackerRank</span>
+                    <span>Career Essentials in Data Analysis — Microsoft &amp; LinkedIn</span>
+                    <span>Google Cloud Study Jam — Google Cloud</span>
+                </div>
+                <div class="certs-slide" aria-hidden="true">
+                    <span>Java DSA — Coding Ninjas</span>
+                    <span>SQL Advanced — HackerRank</span>
+                    <span>Career Essentials in Data Analysis — Microsoft &amp; LinkedIn</span>
+                    <span>Google Cloud Study Jam — Google Cloud</span>
+                </div>
+            </div>
+        </section>
 
+        <section id="achievement" class="reveal">
+            <h1 class="section-heading mb75px">
+                <span><i class="fa-solid fa-trophy" aria-hidden="true"></i></span>
+                <span>ACHIEVEMENTS</span>
+            </h1>
             <div class="ach-container">
-                <div class="ach-box" style="background-image: url(images/scholar.jpg) ;">
+                <div class="ach-box" style="background-image: url(images/scholar.jpg);">
                     <div class="box-slide">
-                        <h1 class="box-silde-h"><a class="box-a"  target="_blank">Reliance Foundation Scholar</a></h1>
-                        <p class="box-slide-p">  The Reliance Foundation Scholarship (RFS) is a prestigious program aimed at nurturing and empowering talented individuals to achieve their full potential. As a recipient of the RFS, I have been afforded unparalleled opportunities for personal and academic growth. Moreover, participation in RFS activities, workshops, and community engagements has facilitated the development of invaluable skills such as leadership, critical thinking, and problem-solving. By being a part of this esteemed initiative, I have not only enhanced my academic prowess but also cultivated a strong sense of social responsibility and commitment to making a positive impact in the world.<br> <br>
-                            <b> Tech Stack: HTML, CSS, JavaScript</b>
-                        
-                         </p>
+                        <h2 class="box-silde-h">Reliance Foundation Scholar</h2>
+                        <p class="box-slide-p">Recognized for academic excellence and leadership.</p>
                     </div>
                 </div>
-                <div class="ach-box" style="background-image: url(images/NUKKAD.jpg) ;">
-
+                <div class="ach-box" style="background-image: url(images/NUKKAD.jpg);">
                     <div class="box-slide">
-                        
-                        <h1 class="box-silde-h"><a class="box-a"  target="_blank">NUKKAD NATAK</a></h1>
-                        <p class="box-slide-p">  The Nukkad Natak (street play) competition at IIT Kharagpur featured various teams performing short, socially relevant plays. The play I participated in secured second prize.Through powerful dialogue and emotive gestures, we captured the audience's attention and provoked introspection on pressing issues facing our world today. Our team's dedication to authenticity and impactful storytelling resonated profoundly, earning us recognition and acclaim as we illuminated the stage with our message of hope and change. <br> <br>
-                            
-                        
-                         </p>                        
+                        <h2 class="box-silde-h">Nukkad Natak — IIT Kharagpur</h2>
+                        <p class="box-slide-p">Secured 2nd Prize at IIT Kharagpur Anubhuti Dramatics 2023.</p>
                     </div>
                 </div>
-                
-                <div class="ach-box" style="background-image: url(images/cloud_.jpg) ;">
+                <div class="ach-box" style="background-image: url(images/cloud_.jpg);">
                     <div class="box-slide">
-                        <h1 class="box-silde-h"><a class="box-a"  target="_blank">Google Cloud Study Jams</a></h1>
-                        <p class="box-slide-p">  I have recently completed the Google Cloud Study Jams certification program, which is an interactive series of workshops and study sessions designed to introduce participants to various Google Cloud concepts and services. Throughout the program, I gained hands-on experience with cloud computing fundamentals, such as virtual machines, storage, databases, and networking on Google Cloud Platform (GCP). Additionally, I explored new concepts like Kubernetes for container orchestration, BigQuery for data analytics, and machine learning with TensorFlow on GCP. This certification has equipped me with valuable skills and knowledge in cloud computing.<br> <br>
-                            <b> Tech Stack: HTML, CSS, JavaScript</b>
-                        
-                         </p>
+                        <h2 class="box-silde-h">Hackathon &amp; leadership</h2>
+                        <p class="box-slide-p">Top 10 team in the internal Smart India Hackathon selection.</p>
                     </div>
-                </div>
-               
                 </div>
             </div>
-
         </section>
 
-
-
-        <section id="contact">
-            <h1 class="section-heading mb75px">
-                <span>
-                    <i class="fa-solid fa-address-card"></i>
-                </span>
-                <span>
-                    CONTACT
-                </span>
-            </h1>
+        <section id="contact" class="reveal">
+            <div class="contact-band">
+                <h1 class="section-heading">
+                    <span><i class="fa-solid fa-address-card" aria-hidden="true"></i></span>
+                    <span>CONTACT</span>
+                </h1>
+                <p class="contact-pitch">Building backends that ops teams actually use. Let's talk.</p>
+            </div>
             <div id="contact-container">
                 <div class="contact-form-container">
-                    <form id="contact-form">
-                        <input type="text" name="name" id="form-name" placeholder="Name">
-                        <input type="email" name="email" id="form-email" placeholder="email">
-                        <textarea name="text" id="form-desc" cols="30" rows="" placeholder="Description"></textarea>
-                        <button name="Submit" type="submit" id="form-submit"> SEND MESSAGE</a> </button>
+                    <form id="contact-form" novalidate>
+                        <label class="visually-hidden" for="form-name">Name</label>
+                        <input type="text" name="name" id="form-name" placeholder="Name" required autocomplete="name">
+                        <label class="visually-hidden" for="form-email">Email</label>
+                        <input type="email" name="email" id="form-email" placeholder="Email" required autocomplete="email">
+                        <label class="visually-hidden" for="form-desc">Message</label>
+                        <textarea name="message" id="form-desc" cols="30" rows="5" placeholder="Message" required></textarea>
+                        <button name="submit" type="submit" id="form-submit">SEND MESSAGE</button>
                     </form>
                 </div>
                 <div id="my-details-container">
-
-                    <h3> Get In touch </h3>
-                    <p> I am an ambitious individual pursuing a B.Tech in Computer Science Engineering. Proficient in
-                        HTML, CSS, and JavaScript, I've showcased my skills through projects and certifications, such as
-                        achieving excellence in CSS on HackerRank and mastering Java, Data Structures and Algorithms
-                        with Coding Ninjas. </p>
-
-
+                    <h3>Get in touch</h3>
+                    <p>
+                        Backend Software Developer with production experience in Java, Spring Boot, Kafka, Redis, and
+                        MySQL. Open to backend roles and collaborations — reach out via email or LinkedIn.
+                    </p>
                     <div class="my-details-info-container">
-                        <i class="far fa-envelope"></i>
+                        <i class="far fa-envelope" aria-hidden="true"></i>
                         <span><a href="mailto:kritikamodi766@gmail.com">kritikamodi766@gmail.com</a></span>
                     </div>
+                    <div class="my-details-info-container">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <span><a href="tel:+919507595597">+91 9507595597</a></span>
+                    </div>
+                    <div class="my-details-info-container">
+                        <i class="fas fa-file-arrow-down" aria-hidden="true"></i>
+                        <span><a href="KritikaModi_CV.docx" download>Download resume (.docx)</a></span>
+                    </div>
                 </div>
-
             </div>
             <div>
                 <ul class="horizontal-list text-center social-icons">
-
-                    <li><a href="https://www.linkedin.com/in/kritika-modi-897b36197/" target="_blank"><i
-                                class="fa-brands fa-linkedin-in"></i></a></li>
-
-                    <li><a href="https://github.com/kritikamodi-17" target="_blank"><i
-                                class="fa-brands fa-github"></i></a></li>
-
-                    <li><a href="https://twitter.com/KritikaModi08" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                    <li>
+                        <a href="https://www.linkedin.com/in/kritika-modi-897b36197/" target="_blank"
+                            rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"
+                                aria-hidden="true"></i></a>
                     </li>
-
-                    <li><a href="mailto:kritikamodi766@gmail.com" target="_blank"><i class="fa-solid fa-reply"></i></a></li>
+                    <li>
+                        <a href="https://github.com/kritikamodi-17" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                    </li>
+                    <li>
+                        <a href="https://twitter.com/KritikaModi08" target="_blank" rel="noopener noreferrer"
+                            aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+                    </li>
+                    <li>
+                        <a href="mailto:kritikamodi766@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"
+                                aria-hidden="true"></i></a>
+                    </li>
                 </ul>
-
             </div>
         </section>
 
     </main>
 
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Kritika Modi · Backend Developer</p>
+    </footer>
 
     <script type="text/javascript" src="script.js"></script>
 
