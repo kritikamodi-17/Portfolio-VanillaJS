@@ -27,6 +27,14 @@ Portfolio-VanillaJS/
 README.md
 ```
 
+## Live site
+
+Once GitHub Pages is enabled, the site is published at:
+
+**https://kritikamodi-17.github.io/Portfolio-VanillaJS/**
+
+Deploys automatically from the `main` branch via GitHub Actions (`.github/workflows/deploy-pages.yml`).
+
 ## Run locally
 
 From the repo root:
