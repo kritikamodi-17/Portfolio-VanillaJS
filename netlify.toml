@@ -1,0 +1,3 @@
+[build]
+  publish = "Portfolio-VanillaJS"
+  command = "echo 'Static site — no build step'"
